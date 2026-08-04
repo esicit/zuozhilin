@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+    <defs>
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#050810" stop-opacity="1"/>
+            <stop offset="50%" stop-color="#0a0f1c" stop-opacity="1"/>
+            <stop offset="100%" stop-color="#111827" stop-opacity="1"/>
+        </linearGradient>
+        <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.4"/>
+            <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#0066ff" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#0066ff" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="gridPattern" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+            <path d="M 80 0 L 0 0 0 80" fill="none" stroke="rgba(0,240,255,0.05)" stroke-width="1"/>
+        </pattern>
+    </defs>
+
+    <!-- Base background -->
+    <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+
+    <!-- Grid pattern -->
+    <rect width="1920" height="1080" fill="url(#gridPattern)"/>
+
+    <!-- Glowing orbs -->
+    <circle cx="300" cy="300" r="400" fill="url(#orb1)"/>
+    <circle cx="1500" cy="200" r="350" fill="url(#orb2)"/>
+    <circle cx="900" cy="900" r="500" fill="url(#orb3)"/>
+    <circle cx="1700" cy="800" r="300" fill="url(#orb1)" opacity="0.6"/>
+    <circle cx="200" cy="700" r="250" fill="url(#orb2)" opacity="0.5"/>
+
+    <!-- Decorative lines -->
+    <g stroke="rgba(0,240,255,0.15)" stroke-width="1" fill="none">
+        <line x1="0" y1="200" x2="1920" y2="200"/>
+        <line x1="0" y1="400" x2="1920" y2="400"/>
+        <line x1="0" y1="600" x2="1920" y2="600"/>
+        <line x1="0" y1="800" x2="1920" y2="800"/>
+        <line x1="300" y1="0" x2="300" y2="1080"/>
+        <line x1="600" y1="0" x2="600" y2="1080"/>
+        <line x1="900" y1="0" x2="900" y2="1080"/>
+        <line x1="1200" y1="0" x2="1200" y2="1080"/>
+        <line x1="1500" y1="0" x2="1500" y2="1080"/>
+    </g>
+
+    <!-- Decorative dots/nodes -->
+    <g fill="#00f0ff" opacity="0.6">
+        <circle cx="300" cy="200" r="3"/>
+        <circle cx="600" cy="400" r="3"/>
+        <circle cx="900" cy="200" r="3"/>
+        <circle cx="1200" cy="400" r="3"/>
+        <circle cx="1500" cy="200" r="3"/>
+        <circle cx="300" cy="600" r="3"/>
+        <circle cx="600" cy="800" r="3"/>
+        <circle cx="900" cy="600" r="3"/>
+        <circle cx="1200" cy="800" r="3"/>
+        <circle cx="1500" cy="600" r="3"/>
+        <circle cx="300" cy="800" r="3"/>
+        <circle cx="600" cy="600" r="3"/>
+        <circle cx="900" cy="800" r="3"/>
+        <circle cx="1200" cy="600" r="3"/>
+        <circle cx="1500" cy="800" r="3"/>
+    </g>
+
+    <!-- Hexagon shape -->
+    <g transform="translate(960, 540)" opacity="0.3">
+        <path d="M 0 -200 L 173 -100 L 173 100 L 0 200 L -173 100 L -173 -100 Z" fill="none" stroke="#00f0ff" stroke-width="1.5"/>
+        <path d="M 0 -150 L 130 -75 L 130 75 L 0 150 L -130 75 L -130 -75 Z" fill="none" stroke="#a855f7" stroke-width="1"/>
+        <path d="M 0 -100 L 87 -50 L 87 50 L 0 100 L -87 50 L -87 -50 Z" fill="none" stroke="#00f0ff" stroke-width="0.8"/>
+    </g>
+
+    <!-- Code-like text scattered -->
+    <g font-family="monospace" font-size="14" fill="rgba(0,240,255,0.3)">
+        <text x="100" y="120">const team = new Team({ privacy: true })</text>
+        <text x="1300" y="150">function innovate() { return <idea /> }</text>
+        <text x="200" y="900">// Privacy First • Design Above All</text>
+        <text x="1100" y="950">if (user.experience) { experience.elevate() }</text>
+        <text x="150" y="500">import { Future } from 'team/core';</text>
+        <text x="1400" y="550">export default class Solution {}</text>
+    </g>
+</svg>
